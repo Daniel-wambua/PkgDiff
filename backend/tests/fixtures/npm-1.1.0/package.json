@@ -1,0 +1,12 @@
+{
+  "name": "sample-widget",
+  "version": "1.1.0",
+  "license": "UNLICENSED",
+  "repository": "https://mirror.example.invalid/sample-widget",
+  "scripts": {
+    "postinstall": "node scripts/setup.js"
+  },
+  "dependencies": {
+    "lodas": "^4.0.0"
+  }
+}

@@ -1,0 +1,49 @@
+services:
+  api:
+    build:
+      context: .
+      target: api
+    environment:
+      PKGDIFF_CACHE_DIR: /data/cache
+      PKGDIFF_DATABASE: /data/reports.sqlite3
+      PKGDIFF_MAX_DOWNLOAD_BYTES: "62914560"
+      PKGDIFF_MAX_UNPACKED_BYTES: "262144000"
+    volumes:
+      - pkgdiff-data:/data
+    tmpfs:
+      - /tmp:size=512m,noexec,nosuid,nodev
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    pids_limit: 128
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=2)"]
+      interval: 20s
+      timeout: 3s
+      retries: 3
+
+  web:
+    build:
+      context: .
+      target: web
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx:size=16m
+      - /var/run:size=1m
+      - /tmp:size=16m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped
+
+volumes:
+  pkgdiff-data:

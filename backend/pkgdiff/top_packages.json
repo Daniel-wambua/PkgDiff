@@ -1,0 +1,12 @@
+{
+  "npm": [
+    "react", "lodash", "express", "chalk", "debug", "commander", "axios", "typescript",
+    "webpack", "vite", "eslint", "dotenv", "glob", "minimatch", "semver", "postcss",
+    "next", "uuid", "moment", "ws", "request", "yargs", "chalk", "cross-spawn"
+  ],
+  "PyPI": [
+    "requests", "urllib3", "numpy", "pandas", "pytest", "flask", "django", "fastapi",
+    "pydantic", "setuptools", "wheel", "click", "rich", "boto3", "cryptography",
+    "pyyaml", "jinja2", "sqlalchemy", "httpx", "attrs", "typing-extensions"
+  ]
+}
