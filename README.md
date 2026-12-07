@@ -1,6 +1,6 @@
 <div align="center">
   <img src="frontend/public/pkgdiff-logo.svg" alt="PkgDiff" width="300">
-  <p><strong>See what changed between package releases—and what deserves a closer look.</strong></p>
+  <p><strong>See what changed between package releases-and what deserves a closer look.</strong></p>
   <p>
     <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white" alt="Python 3.12 or newer"></a>
     <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white" alt="Node.js 20 or newer"></a>
@@ -110,7 +110,7 @@ New dependency age and recent download counts are fetched from npm/PyPI-related 
 
 ### Risk score
 
-Finding weights are visible in each finding and in the breakdown: critical 30, high 20, medium 10, low 4, informational 0. Contributions are linked to finding IDs and capped at 100. Verdict bands are Clean (0–19), Review (20–44), Suspicious (45–69), and Likely Malicious (70–100). A confidence estimate is shown separately; none of these labels guarantees package intent.
+Finding weights are visible in each finding and in the breakdown: critical 30, high 20, medium 10, low 4, informational 0. Contributions are linked to finding IDs and capped at 100. Verdict bands are Clean (0-19), Review (20-44), Suspicious (45-69), and Likely Malicious (70-100). A confidence estimate is shown separately; none of these labels guarantees package intent.
 
 ## API
 
